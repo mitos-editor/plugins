@@ -1,0 +1,12 @@
+[[language]]
+name = "json-notes"
+language-id = "json"
+scope = "source.json-notes"
+file-types = ["mitosjson"]
+grammar = "json"
+language-servers = ["json-notes"]
+
+[language-server.json-notes]
+command = "vscode-json-language-server"
+args = ["--stdio"]
+config.provideFormatter = false

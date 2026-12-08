@@ -1,0 +1,4 @@
+inherits = "default"
+
+"ui.cursorline.primary" = { bg = "#21303e" }
+"ui.selection.primary" = { bg = "#344b60" }
